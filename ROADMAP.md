@@ -37,5 +37,5 @@ Roadmap ini disusun berurutan dari perancangan, backend, aplikasi Android (Flutt
 ## Fase 6: Pengujian & Finalisasi Luaran
 - [x] Tulis unit & widget test (`flutter test`) menggunakan `FakeScanner` & `FakeOcr` untuk menguji `OcrParser` dan controller.
 - [x] Uji skenario error jaringan (offline, timeout, `400`, `401`, `404`, `500`) di aplikasi.
-- [ ] Uji *end-to-end* di emulator/perangkat Android ber-Google Play dan build APK release (`--obfuscate --split-debug-info`).
+- [x] Uji *end-to-end* di emulator/perangkat Android ber-Google Play dan build APK release (`--obfuscate --split-debug-info`).
 - [ ] Lengkapi video demo dan slide presentasi, lalu finalisasi commit di Git.

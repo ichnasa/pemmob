@@ -47,14 +47,19 @@ class BaseApiController extends BaseController
      */
     protected function getRequestData(): array
     {
-        $json = $this->request->getJSON(true);
-        if (is_array($json)) {
-            return $json;
-        }
         $post = $this->request->getPost();
         if (is_array($post) && $post !== []) {
             return $post;
         }
+
+        $contentType = $this->request->getHeaderLine('Content-Type');
+        if (str_contains(strtolower($contentType), 'application/json')) {
+            $json = $this->request->getJSON(true);
+            if (is_array($json)) {
+                return $json;
+            }
+        }
+
         $raw = $this->request->getRawInput();
         return is_array($raw) ? $raw : [];
     }

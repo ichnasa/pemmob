@@ -33,7 +33,7 @@ Pengguna → Android App (Flutter + GetX) → Google ML Kit (Scanner & OCR)
 - Penanganan error jaringan (`ApiException` + tombol *Coba Lagi*)
 
 ## 5. Luaran Proyek
-- [ ] Aplikasi Android (`.apk`)
+- [x] Aplikasi Android (`.apk`)
 - [x] Source Code Aplikasi Android ([mobile/](mobile/))
 - [x] Source Code Backend REST API CI4 ([backend/](backend/)) & Struktur Database ([DATABASE.md](docs/DATABASE.md))
 - [x] Dokumentasi Endpoint API ([API_SPEC.md](docs/API_SPEC.md))
